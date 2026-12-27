@@ -1,0 +1,10 @@
+name = "FerrethLeanLab"
+version = "0.1.0"
+defaultTargets = ["ferrethleanlab"]
+
+[[lean_lib]]
+name = "FerrethLeanLab"
+
+[[lean_exe]]
+name = "ferrethleanlab"
+root = "Main"

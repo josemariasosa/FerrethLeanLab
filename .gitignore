@@ -1,0 +1,6 @@
+/.lake
+/tools/extract-not/target
+/experiments/sail-rv64-spike/.lake
+/experiments/sail-rv64-spike/vendor
+/experiments/sail-rv64-spike/lake-manifest.json
+.DS_Store

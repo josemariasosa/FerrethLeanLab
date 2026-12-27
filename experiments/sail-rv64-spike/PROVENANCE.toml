@@ -1,0 +1,39 @@
+# Pinned Provenance for the Isolated Sail RV64 Research Spike
+#
+# This subproject is strictly exploratory and isolated from both `ferreth` and
+# the root `FerrethLeanLab` Lake package. Run `python3 scripts/fetch_sail_model.py`
+# to populate `vendor/` from these exact pins and verify canonical tree SHA-256 digests.
+
+[spike]
+lean_toolchain = "leanprover/lean4:v4.37.1"
+strategy_a0_ferreth_head = "6da2664192920d01cc35aeadbcbb697e19521b6c"
+strategy_a0_full_image_sha256 = "039478eb6c4a3cc554da09877b465c8e800d9dd75b6efb1a7f6fde799397fa2f"
+strategy_a0_body_slice_sha256 = "45f00fb1f0f04cfaa6876c6447e997c0620d3e8af8e8ae9d8b866cc0d8bfd628"
+
+[sail_runtime]
+repository = "https://github.com/rems-project/lean-sail.git"
+tag = "v8"
+commit = "1e5b216bf881ef08da160db63b44ecda430802d6"
+file_count = 15
+tree_sha256 = "b4f8029340bd20e4a41487699733ebeaaf578605496594d88661eb3dc2bdec48"
+upstream_lean_toolchain = "leanprover/lean4:v4.29.0"
+
+[sail_riscv_model]
+repository = "https://github.com/LayerZero-Labs/jolt-qed.git"
+commit = "40b42a12feebf42e6022003f208e605f73f4a197"
+sparse_paths = ["LeanRV64D", "LeanRV64D.lean"]
+file_count = 116
+tree_sha256 = "f7811997cf0526b8dbf61057402a45576218999c2e55bd985af7656f287c05c9"
+upstream_lean_toolchain = "leanprover/lean4:v4.36.0"
+# Upstream provenance recorded in jolt-qed's sail-import/PROVENANCE.toml:
+upstream_sail_riscv_repo = "https://github.com/abiswas3/sail-riscv"
+upstream_sail_riscv_commit = "266473f8b2872ac25f5cfaf5a4293d6421a40b5d"
+upstream_sail_compiler_repo = "https://github.com/rems-project/sail"
+upstream_sail_compiler_commit = "2ae2199f8890180a8f9653f6ea08e54cd9790220"
+upstream_sail_compiler_version = "0.20.3"
+upstream_hart_config = "sail-import/rv64d_jolt.json"
+upstream_patches = [
+  "sail-import/patches/sail-riscv-lean-handwritten.patch (sha256: 095a3d4b82574d45735622339bcf6674e0d58c8975c04634c983876ec8d3b767)",
+  "sail-import/patches/sail-riscv-jolt-hart.patch (sha256: 71714e1af050af5b6bc77c8e7182f9d5a8523f2a53d6a8d635354ff45b9417ee)",
+  "sail-import/patches/1774-type-arithmetic.patch (sha256: a00368bdc758e9073b7ab08e0d70dc41b815f15d7fcfe9fdc9e501637d09b1a2)",
+]

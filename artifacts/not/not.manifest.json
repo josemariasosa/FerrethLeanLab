@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "strategy": "A0",
+  "opcode": "NOT",
+  "evm_bytecode_hex": "19",
+  "compiler_repo_head": "6da2664192920d01cc35aeadbcbb697e19521b6c",
+  "compiler_repo_dirty": false,
+  "entry_pc": "0x80000000",
+  "exit_pc": "0x800ffffc",
+  "termination_entry_pcs": [
+    "0x8000005c",
+    "0x80000080",
+    "0x800000a8"
+  ],
+  "instruction_limit": 52,
+  "normal_termination_instructions": 9,
+  "exceptional_termination_instructions": 20,
+  "full_image": {
+    "file": "not.bin",
+    "byte_len": 208,
+    "word_len": 52,
+    "sha256": "039478eb6c4a3cc554da09877b465c8e800d9dd75b6efb1a7f6fde799397fa2f"
+  },
+  "fragment_slice": {
+    "file": "not_fragment.bin",
+    "word_start": 0,
+    "word_end": 23,
+    "byte_start": 0,
+    "byte_end": 92,
+    "word_len": 23,
+    "byte_len": 92,
+    "sha256": "46db0dee4b02a80fd9ecb5146a7478fed8fbce09f29efc1844a90d6525036df7"
+  },
+  "computational_body_slice": {
+    "file": "not_body.bin",
+    "word_start": 9,
+    "word_end": 21,
+    "byte_start": 36,
+    "byte_end": 84,
+    "word_len": 12,
+    "byte_len": 48,
+    "sha256": "45f00fb1f0f04cfaa6876c6447e997c0620d3e8af8e8ae9d8b866cc0d8bfd628"
+  },
+  "ferreth_assembly": {
+    "file": "not.ferreth.asm",
+    "sha256": "11267d66ad9a5c19c5e75e733b817638dc613eabeacfc91228ae2b45ff540aab"
+  },
+  "elf_wrapper": {
+    "file": "not.elf",
+    "text_offset": 64,
+    "text_len": 208,
+    "sha256": "d2cdf53431bc7f33cb66bbc47a8f686073386596f7b4969ae73f4e4aa9174686"
+  }
+}

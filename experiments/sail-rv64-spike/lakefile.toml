@@ -1,0 +1,20 @@
+name = "SailRv64Spike"
+defaultTargets = ["SailRv64Spike"]
+moreLeanArgs = ["--tstack=400000"]
+
+[[require]]
+name = "Sail"
+path = "vendor/lean-sail"
+
+[[require]]
+name = "FerrethLeanLab"
+path = "../.."
+
+[[lean_lib]]
+name = "LeanRV64D"
+srcDir = "vendor/jolt-qed"
+leanOptions.weak.linter.style.nameCheck = false
+moreLeancArgs = ["-fbracket-depth=500"]
+
+[[lean_lib]]
+name = "SailRv64Spike"
