@@ -1,0 +1,116 @@
+{
+  "toolchain": {
+    "name": "leanprover/lean4:v4.36.0",
+    "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "source_url": "https://github.com/leanprover/lean4.git",
+    "darwin_aarch64_archive_url": "https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-darwin_aarch64.tar.zst",
+    "darwin_aarch64_archive_sha256": "49acada8749ad1343eff1224a3d2510ac61ed53363d37b5e738e8c587e7deabd"
+  },
+  "baseline_toolchain": "leanprover/lean4:v4.37.1",
+  "disk_budget_bytes": 21474836480,
+  "checkpoint": {
+    "url": "https://github.com/josemariasosa/FerrethLeanLab.git",
+    "rev": "e3380e6dfad3b4014e378c13a3e918c31bd78fc2"
+  },
+  "compiler": {
+    "url": "https://github.com/josemariasosa/ferreth.git",
+    "rev": "6da2664192920d01cc35aeadbcbb697e19521b6c"
+  },
+  "sail": {
+    "url": "https://github.com/rems-project/lean-sail",
+    "rev": "1e5b216bf881ef08da160db63b44ecda430802d6",
+    "file_count": 15,
+    "tree_sha256": "b4f8029340bd20e4a41487699733ebeaaf578605496594d88661eb3dc2bdec48"
+  },
+  "jolt": {
+    "url": "https://github.com/LayerZero-Labs/jolt-qed.git",
+    "rev": "40b42a12feebf42e6022003f208e605f73f4a197",
+    "file_count": 116,
+    "tree_sha256": "f7811997cf0526b8dbf61057402a45576218999c2e55bd985af7656f287c05c9"
+  },
+  "sail_generation": {
+    "riscv_source_url": "https://github.com/abiswas3/sail-riscv",
+    "riscv_source_revision": "266473f8b2872ac25f5cfaf5a4293d6421a40b5d",
+    "sail_compiler_url": "https://github.com/rems-project/sail",
+    "sail_compiler_revision": "2ae2199f8890180a8f9653f6ea08e54cd9790220",
+    "sail_compiler_version": "0.20.3",
+    "hart_config": "sail-import/rv64d_jolt.json",
+    "patches": {
+      "sail-import/patches/sail-riscv-lean-handwritten.patch": "095a3d4b82574d45735622339bcf6674e0d58c8975c04634c983876ec8d3b767",
+      "sail-import/patches/sail-riscv-jolt-hart.patch": "71714e1af050af5b6bc77c8e7182f9d5a8523f2a53d6a8d635354ff45b9417ee",
+      "sail-import/patches/1774-type-arithmetic.patch": "a00368bdc758e9073b7ab08e0d70dc41b815f15d7fcfe9fdc9e501637d09b1a2"
+    }
+  },
+  "dependencies": [
+    {
+      "name": "evmlean",
+      "url": "https://github.com/lefterislazar/EVMLean.git",
+      "rev": "771bd5bfa1043f8bfec69bba2f6f4c71e12fdcc0"
+    },
+    {
+      "name": "Sail",
+      "url": "https://github.com/rems-project/lean-sail",
+      "rev": "1e5b216bf881ef08da160db63b44ecda430802d6"
+    },
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703"
+    }
+  ],
+  "cache": {
+    "repo": "leanprover-community/mathlib4",
+    "container": "master",
+    "roots": [
+      "Batteries",
+      "Mathlib.Algebra.Order.Floor.Ring",
+      "Mathlib.Data.BitVec",
+      "Mathlib.Data.Finmap",
+      "Mathlib.Data.Multiset.Sort",
+      "Mathlib.Data.Nat.Log",
+      "Mathlib.Data.Vector.Basic",
+      "Mathlib.Tactic.Ring"
+    ]
+  }
+}
+

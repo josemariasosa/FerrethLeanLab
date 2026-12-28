@@ -1,0 +1,5 @@
+{
+  "allowed_hard_gate": ["propext", "Classical.choice", "Quot.sound"],
+  "observational_only": ["not_as_xor"],
+  "forbidden_in_all": ["sorryAx"]
+}

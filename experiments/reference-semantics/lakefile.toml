@@ -1,0 +1,43 @@
+name = "ReferenceSemantics"
+defaultTargets = ["ReferenceSemantics"]
+moreLeanArgs = ["--tstack=400000"]
+
+[leanOptions]
+pp.unicode.fun = true
+
+[[require]]
+name = "evmlean"
+git = "https://github.com/lefterislazar/EVMLean.git"
+rev = "771bd5bfa1043f8bfec69bba2f6f4c71e12fdcc0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "Sail"
+git = "https://github.com/rems-project/lean-sail"
+rev = "1e5b216bf881ef08da160db63b44ecda430802d6"
+
+[[lean_lib]]
+name = "LeanRV64D"
+srcDir = "vendor/jolt-qed"
+leanOptions.weak.linter.style.nameCheck = false
+moreLeancArgs = ["-fbracket-depth=500"]
+
+[[lean_lib]]
+name = "FerrethLeanLab"
+srcDir = "vendor/checkpoint"
+
+[[lean_lib]]
+name = "SailRv64Spike"
+srcDir = "vendor/checkpoint"
+
+[[lean_lib]]
+name = "AuditCommon"
+
+[[lean_lib]]
+name = "ReferenceSemantics"
+allowNonModules = true
+

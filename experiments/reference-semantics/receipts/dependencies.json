@@ -1,0 +1,72 @@
+{
+  "manifest_sha256": "b5082b0a5583d562a6034b1744781d0d564d486d04e0905fc349c6fdd7fcf6c6",
+  "dependencies": [
+    {
+      "name": "evmlean",
+      "url": "https://github.com/lefterislazar/EVMLean.git",
+      "rev": "771bd5bfa1043f8bfec69bba2f6f4c71e12fdcc0",
+      "git_tree": "db1ea7bce4331a40dcc7d9028199803359b3f6ee"
+    },
+    {
+      "name": "Sail",
+      "url": "https://github.com/rems-project/lean-sail",
+      "rev": "1e5b216bf881ef08da160db63b44ecda430802d6",
+      "git_tree": "2a070cb097eaf0eff308e67ba090c9eabc79da17"
+    },
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "git_tree": "501eafb7ebff36206265263f5ef70166d6d7f9c7"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "git_tree": "b3bc794fc8b303c36ad1dc166f506bec9fc6e5d9"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "git_tree": "90ef0ff8b8a89217ae89192040537b69134750da"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "git_tree": "15f04b2b5ca7d37157d5107972f9b558f7c0f2ad"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "git_tree": "b74dbe730e1d934137b62ea0715cc56d0faad8bc"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "git_tree": "5c6c19d2bb3ebb3782040a6c365c646e57b3ee54"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "git_tree": "4dc3640943a28d477af64e37b4acb4c2bfb10906"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "git_tree": "4e8e144160181b85e3c81c18afdb78a026a0b0dd"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+      "git_tree": "4b16d89b2945e965b45f505d85772ba9ef0c2aed"
+    }
+  ],
+  "sail_tree_sha256": "b4f8029340bd20e4a41487699733ebeaaf578605496594d88661eb3dc2bdec48"
+}

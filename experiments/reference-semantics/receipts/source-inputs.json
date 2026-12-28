@@ -1,0 +1,23 @@
+{
+  "artifacts": {
+    "artifacts/not/not.bin": "039478eb6c4a3cc554da09877b465c8e800d9dd75b6efb1a7f6fde799397fa2f",
+    "artifacts/not/not.disasm-crosscheck.json": "89f663a9637eb5923cf2f829f5d8b4f86faf00f32fc8a0e6fe7af77ed4522574",
+    "artifacts/not/not.elf": "d2cdf53431bc7f33cb66bbc47a8f686073386596f7b4969ae73f4e4aa9174686",
+    "artifacts/not/not.ferreth.asm": "11267d66ad9a5c19c5e75e733b817638dc613eabeacfc91228ae2b45ff540aab",
+    "artifacts/not/not.llvm-objdump.txt": "e7cf802b03f38a4a6f3f32d919d49af91bc0688bb2b1d573b23ebed794885510",
+    "artifacts/not/not.manifest.json": "285483efb2feb91643e1e72ed04aefb36af10f5bc6b9e4a93cf3715775238c66",
+    "artifacts/not/not_body.bin": "45f00fb1f0f04cfaa6876c6447e997c0620d3e8af8e8ae9d8b866cc0d8bfd628",
+    "artifacts/not/not_fragment.bin": "46db0dee4b02a80fd9ecb5146a7478fed8fbce09f29efc1844a90d6525036df7"
+  },
+  "jolt_tree_sha256": "f7811997cf0526b8dbf61057402a45576218999c2e55bd985af7656f287c05c9",
+  "published_sources": {
+    "FerrethLeanLab.lean": "9fb4318df3d8e787205ea7e05f50340144959cccb75918acd762fce217ac161c",
+    "FerrethLeanLab/Basic.lean": "a88fef4d3efa63c9f9f5c948dd5ba1de3ea09d828ce8388ee83fa3d039e734a4",
+    "FerrethLeanLab/Extracted/NotImage.lean": "337ef93f665de290c004fe4a17c87b0955d5c9d773240c3b66116187853e03b7",
+    "FerrethLeanLab/FirstTheorem.lean": "ba07f64ae3b30a0a3c4fec9e67e4359c7f4c334d37a1c3aec045578ba534c02a",
+    "FerrethLeanLab/NotExpansion.lean": "d0bcf4a329126ef3fc067db8416101357c519600df93af9f336cde4599a28643",
+    "experiments/sail-rv64-spike/SailRv64Spike.lean": "ae9bc0b7fb14accab9305120ddc55f52a90dc6c140d3a1124035f8f1b7a4fde5",
+    "experiments/sail-rv64-spike/SailRv64Spike/LimbNotTriplet.lean": "51283e93e65c162244e7146b730bac2a13f4a3635c4c12756d91a21a1ff3e3af",
+    "experiments/sail-rv64-spike/SailRv64Spike/XoriSpike.lean": "e1a101efd8aba916a8a6d6846868206bfdbf96d89a30215fd55c2b8c6c2326c1"
+  }
+}

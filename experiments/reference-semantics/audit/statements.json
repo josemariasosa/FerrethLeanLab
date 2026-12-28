@@ -1,0 +1,640 @@
+{
+  "FerrethLeanLab.Extracted.NotImage.bodyBytes": {
+    "kind": "definition",
+    "type_sha256": "e1dd562342fdec1182e0110d174b11b9d50f9ca5a86d274301c677833d31241b",
+    "value_sha256": "c91c84ef8ed049d86a0c0591d1d0c1c2a71cf0a470b364185be9affc0a8a1eb5"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyBytes_eq_slice": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "33d5de55fd919ee819d890c6c708a8b7bf76ec33679ab778dda3326aaacbb8f5"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyBytes_length": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "c155fe55839ed7e0b57dac220df9f5d6dfe522e3e97c8cab0dc713311f019745"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodySliceSha256": {
+    "kind": "definition",
+    "type_sha256": "d227dcb3d71dbb9570235c87928a3e4abbeb6743951448676502aec89098e35c",
+    "value_sha256": "ba0052897ee6ef9829ca7df00b135eb7ec18e6fca83cf004b2c047030d0045f1"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyWordEnd": {
+    "kind": "definition",
+    "type_sha256": "bb14ce2f8d8de2bbc0c70a9c173a6ce590f46677aa8d70b525239ac1dfcdeb63",
+    "value_sha256": "0d67c7cedbb2f7d2e585985be8a28cd9f8af5909bb33c1f50f8d849e5b2b958a"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyWordStart": {
+    "kind": "definition",
+    "type_sha256": "bb14ce2f8d8de2bbc0c70a9c173a6ce590f46677aa8d70b525239ac1dfcdeb63",
+    "value_sha256": "54d886de05abcbe253d79c75a0dfa4de38560e5c1b204aa60f571a5f5fccecbf"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyWords": {
+    "kind": "definition",
+    "type_sha256": "a4a39cea60b8c30cc394ffcf23f09fd9d44c519675fcba414edc96ddbec2461a",
+    "value_sha256": "d538018e90a47519030599d1bf772325bb014bc27ebadc54e4e5d30094c2b597"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyWords_encode_bytes": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "9ab58abfe468622fb210ec2fcd1a287a2d351c40c965d47b4353db94d1f3d4e9"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyWords_eq_slice": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "f3d557771b56321975ff19fa927d82194bb09fc615cbde53b8f8bf9dcf3fb766"
+  },
+  "FerrethLeanLab.Extracted.NotImage.bodyWords_length": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "6e691147c8d2e0d69373c74e93488dd3fe580080be3734c989bd8266e9090fa5"
+  },
+  "FerrethLeanLab.Extracted.NotImage.compilerDirty": {
+    "kind": "definition",
+    "type_sha256": "f8c4a82d572fe7c1bfe14df383e32505a97a1ab6ca89ded836e745ead260d480",
+    "value_sha256": "f9fab40dc5a887b59258c4c703510fe35c82843981b151c6b9badb0d83fd0bc0"
+  },
+  "FerrethLeanLab.Extracted.NotImage.compilerHead": {
+    "kind": "definition",
+    "type_sha256": "d227dcb3d71dbb9570235c87928a3e4abbeb6743951448676502aec89098e35c",
+    "value_sha256": "364504014984e34b71a6d64666ef1954950c658e9a6be77bfd28bce8fa3e4a9b"
+  },
+  "FerrethLeanLab.Extracted.NotImage.encodeWordsLE": {
+    "kind": "definition",
+    "type_sha256": "f5ba6f99a01f38866fa38c2e51e644a22df905eaf6a2f791e03d27a65d9044e4",
+    "value_sha256": "3dc889478568eb917a70a69f1f7822dd9c06b2ec94e006bb00cf47f0daaac0f4"
+  },
+  "FerrethLeanLab.Extracted.NotImage.encodeWordsLE_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "0e23383bc7c8cb2f5b9391400779ed3fd1892603d5d7e107e2e498345eb4b34a"
+  },
+  "FerrethLeanLab.Extracted.NotImage.entryPc": {
+    "kind": "definition",
+    "type_sha256": "ee145f113d12a8b3c3c9516f8cfc4b7482ef948582a4bfbcac8faaf5b38f4a61",
+    "value_sha256": "d5d7ab2b7bc1fcabb9cfc803093ae49b8e10c9b771c8997090f2c9ebae13e7b1"
+  },
+  "FerrethLeanLab.Extracted.NotImage.evmBytecode": {
+    "kind": "definition",
+    "type_sha256": "e1dd562342fdec1182e0110d174b11b9d50f9ca5a86d274301c677833d31241b",
+    "value_sha256": "396ce7c73fcf1f76e0affc592dac9a371d22e4d6b4db5f537630ea7be6459313"
+  },
+  "FerrethLeanLab.Extracted.NotImage.evmOpcodeName": {
+    "kind": "definition",
+    "type_sha256": "d227dcb3d71dbb9570235c87928a3e4abbeb6743951448676502aec89098e35c",
+    "value_sha256": "2b53a8d00698ece851dc745ef6eaad6050474fea48aa36866a819a6dbdd01777"
+  },
+  "FerrethLeanLab.Extracted.NotImage.exitPc": {
+    "kind": "definition",
+    "type_sha256": "ee145f113d12a8b3c3c9516f8cfc4b7482ef948582a4bfbcac8faaf5b38f4a61",
+    "value_sha256": "89d6af1882fa6bce237c256dd65e4bbfa5e359facbe7def81e33aaa98adc674f"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentBytes": {
+    "kind": "definition",
+    "type_sha256": "e1dd562342fdec1182e0110d174b11b9d50f9ca5a86d274301c677833d31241b",
+    "value_sha256": "305e6634a10de62e8452c6acc31dfa2b1ac541ec8c8f0a6a0668314ed5d1ba61"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentBytes_eq_slice": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "bf530d3eb5d88856512d61f45a3735e868e43ce61cab9b5b0876e0232c68d544"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentBytes_length": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "5ed0a97165c9c3de95b46e2df0b26214f5e0757c2b2b9b20729eeece02b3fccc"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentSha256": {
+    "kind": "definition",
+    "type_sha256": "d227dcb3d71dbb9570235c87928a3e4abbeb6743951448676502aec89098e35c",
+    "value_sha256": "dec852f3aec26973e849d0173bccc8e3517a4df1818dbcbc0e2a2699b12cd7f5"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentWordEnd": {
+    "kind": "definition",
+    "type_sha256": "bb14ce2f8d8de2bbc0c70a9c173a6ce590f46677aa8d70b525239ac1dfcdeb63",
+    "value_sha256": "b8ae5e30d3078385ff09269cd3b2c90124ac4e35b3451fae9d5dd3c83d1c2d9f"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentWordStart": {
+    "kind": "definition",
+    "type_sha256": "bb14ce2f8d8de2bbc0c70a9c173a6ce590f46677aa8d70b525239ac1dfcdeb63",
+    "value_sha256": "40e8533fce3344e686e2d9c6815e4af9f8fbb672424d37fa8bca8cdeca916381"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentWords": {
+    "kind": "definition",
+    "type_sha256": "a4a39cea60b8c30cc394ffcf23f09fd9d44c519675fcba414edc96ddbec2461a",
+    "value_sha256": "d249d9fd93fcc9a81374cf12d8a0eab8dcdb8025917be69a4976879c409d0f85"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentWords_encode_bytes": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "3647d368ed1bd335f1b33f1e149bb56eb5656fdf90e48bf97f14f21e17bcb5c5"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentWords_eq_slice": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "8cfc8ec1475783ce9f4dafa77f1091edfc4971997d4ef1903c73ec59956abe5f"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fragmentWords_length": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "2edcceb65a4ac4fc22f81250ce089bcc1d009b53c3f0539c1d9ce098712ca012"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fullImageBytes": {
+    "kind": "definition",
+    "type_sha256": "e1dd562342fdec1182e0110d174b11b9d50f9ca5a86d274301c677833d31241b",
+    "value_sha256": "11c60078844b0746827640d190da81bb1078c229c7f551e70cb168fc58d0b843"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fullImageBytes_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "58b121ea50c6c9d0d32d5a8217ef40eb1e19df4e7a899759fef790dfd2cc062b"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fullImageSha256": {
+    "kind": "definition",
+    "type_sha256": "d227dcb3d71dbb9570235c87928a3e4abbeb6743951448676502aec89098e35c",
+    "value_sha256": "9cabfc1bc66d5dbedac17f1473c1e947f72f56a9bc0d87670519c42acdb0b323"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fullImageWords": {
+    "kind": "definition",
+    "type_sha256": "a4a39cea60b8c30cc394ffcf23f09fd9d44c519675fcba414edc96ddbec2461a",
+    "value_sha256": "bf0f13d4daa17fa7fc37e45befb6cc69025f46cc02938743267e7acbf0c1782d"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fullImageWords_encode_bytes": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "64c2b6da77ab73b2bf0a26892273016f50588ae679837c38386f2dd9d4205ec4"
+  },
+  "FerrethLeanLab.Extracted.NotImage.fullImageWords_length": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "9b191658522d6bd3695c3621c83f01a5dd71f4603fabf3ac7bacd59074469d06"
+  },
+  "FerrethLeanLab.Extracted.NotImage.image_ends_before_exitPc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "7e31eec14c7ef6ebcf2748e56a440daa870bb2320ea0251236d4adf55a166dd8"
+  },
+  "FerrethLeanLab.Extracted.NotImage.normalExitPc": {
+    "kind": "definition",
+    "type_sha256": "ee145f113d12a8b3c3c9516f8cfc4b7482ef948582a4bfbcac8faaf5b38f4a61",
+    "value_sha256": "4edeafbc859b498223ce6abae97c8006d83b0b0b97bf4d7c2309cf3d50bc551d"
+  },
+  "FerrethLeanLab.Extracted.NotImage.normalExitPc_matches_fragment_end": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "74ad7bc194552881ad7dd26dfc601c148817381d986546afcc61d34da0c07cd4"
+  },
+  "FerrethLeanLab.Extracted.NotImage.outOfGasExitPc": {
+    "kind": "definition",
+    "type_sha256": "ee145f113d12a8b3c3c9516f8cfc4b7482ef948582a4bfbcac8faaf5b38f4a61",
+    "value_sha256": "93673b4ce9e5b60a23bc6de4a0dfe6f3a04c6edcca0db1136aa3d03b0aca44d5"
+  },
+  "FerrethLeanLab.Extracted.NotImage.underflowExitPc": {
+    "kind": "definition",
+    "type_sha256": "ee145f113d12a8b3c3c9516f8cfc4b7482ef948582a4bfbcac8faaf5b38f4a61",
+    "value_sha256": "d94952100fc0520ff0398fd47bdca1cf221c977e3dd8ce45dcc5c20b50752f15"
+  },
+  "SailRv64Spike.LimbNotTriplet.LimbTripletAssumptions": {
+    "kind": "definition",
+    "type_sha256": "5495c66041d852c2133d68e988f1b3f49d439b86dc60fb8b043c37b2b463df2d",
+    "value_sha256": "6e0102b8419e89e5be5a16fcda33bb0d9efbc35635ff0715bb063b9d7e68d559"
+  },
+  "SailRv64Spike.LimbNotTriplet.decode_extracted_ld": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "3b7fe2e53c39220c3bace5caad9a184db660b52a09fa0f727bcd7d9556f08c76"
+  },
+  "SailRv64Spike.LimbNotTriplet.decode_extracted_sd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "162a2646795a2900dc4637d0e9c36c72e45cb0f7dc76506d77ae6cdf128c2de3"
+  },
+  "SailRv64Spike.LimbNotTriplet.execute_extracted_ld": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "11d3b7ad9214b8842896a5c06908374b0964c37778000e543b2462e69e5d6ea7"
+  },
+  "SailRv64Spike.LimbNotTriplet.execute_extracted_sd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "078bb8127a644d96d4171a4ce7753090db826cf93a347d37b6a413ef4ee65968"
+  },
+  "SailRv64Spike.LimbNotTriplet.extractedLdWord": {
+    "kind": "definition",
+    "type_sha256": "76176cbc3afe51eb965f3aea9807c52500ef2f728f35cdea8507673e9cc27a41",
+    "value_sha256": "4e48c1757dfcbbd0e41f4bc41ca767316eb4dfedf46b97cb1475bb7800d5bff7"
+  },
+  "SailRv64Spike.LimbNotTriplet.extractedLdWord_eq": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "6583cbc8f88468734c33ff8fd2fa39429f4d647717842440a9939e158ae1b02c"
+  },
+  "SailRv64Spike.LimbNotTriplet.extractedSdWord": {
+    "kind": "definition",
+    "type_sha256": "76176cbc3afe51eb965f3aea9807c52500ef2f728f35cdea8507673e9cc27a41",
+    "value_sha256": "5b2d50f42852bc1e83e2fff4f2085449eecc84ae5ccb572532cf8beced7653f4"
+  },
+  "SailRv64Spike.LimbNotTriplet.extractedSdWord_eq": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "805a72f49cb981117516f29d33fcd5576414fcb82fe0b3751b58877e44d31b51"
+  },
+  "SailRv64Spike.LimbNotTriplet.extracted_ld_xori_sd_limb_not": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "05a53484db94b5d1fb30b01ee3ce4b05c8333ec76413a7a60759a2651a6743b7"
+  },
+  "SailRv64Spike.LimbNotTriplet.ferrethDramPma": {
+    "kind": "definition",
+    "type_sha256": "3e4306767aef92ea4ab325e308b838ca3553f576f55fe267a6c53ce87d20ee1e",
+    "value_sha256": "8b173da016c2c1eb6aba256568a6aadb9336a68e9f453f48e0bf882c069cb586"
+  },
+  "SailRv64Spike.LimbNotTriplet.memHasU64LE": {
+    "kind": "definition",
+    "type_sha256": "eee6ac62df7c6c096ec653954a9257c4d107eaddb50891eafe47463c0afc9e01",
+    "value_sha256": "2fa440014a129b488a56429f96716bcaa56a396cf31e8485107074a20869d5ae"
+  },
+  "SailRv64Spike.XoriSpike.SailState": {
+    "kind": "definition",
+    "type_sha256": "4868df32eed58d9e0b4ef3d4384d1965ed70d6b2dbb6ce371b597e2297193f9f",
+    "value_sha256": "b6d9ebaaca073cf84d7c145f128c6fdca49b80ac6dabc1a710f76f18c6e0207e"
+  },
+  "SailRv64Spike.XoriSpike.decode_and_execute_extracted_xori": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "4aa8cd8e46e2a997ae88e58278c33ff6e790491d2d533a19e6dbda7c3bbdc96f"
+  },
+  "SailRv64Spike.XoriSpike.decode_extracted_xori": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "85a779207d5e934abb69bee1716bc96fd01f6fe101fb20910588fbcd1fa81a8a"
+  },
+  "SailRv64Spike.XoriSpike.execute_extracted_xori": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "c5d66fcecee3f6c6271581c61f3db6e39d085235cc3ccf759744f7473421ad3e"
+  },
+  "SailRv64Spike.XoriSpike.extractedXoriWord": {
+    "kind": "definition",
+    "type_sha256": "76176cbc3afe51eb965f3aea9807c52500ef2f728f35cdea8507673e9cc27a41",
+    "value_sha256": "897412ab64ab5a88a59df9c5a41ac3b4521b729d2774123475810882937dbed9"
+  },
+  "SailRv64Spike.XoriSpike.extractedXoriWord_eq": {
+    "axioms": [],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "15e83b93a1b5854536353b84c2819eea0e804689338ce6162f086d65dc563995"
+  },
+  "SailRv64Spike.XoriSpike.zicfilp_disabled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "5563e4979953073c000ea61d5ceddda301a02c8f76953e762719c47d33c24e84"
+  },
+  "SailRv64Spike.XoriSpike.zicsr_enabled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "f880ad07000c3421cda3f14b001ec87e71c1d2150a86b27b80eedabb83955084"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.assumptions_after_x5_write": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "1544753e84e5bc302f495d952c96eca894ef14711741b2e4273cf755f5601d23"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.effectivePrivilege_machine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "48e00b00bed0825b2402986d6dc1b19893c219af4c0f6d458f537afd99c51bc9"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.effective_addr_aligned": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "c7aeb5b43ba59b775dcb18bd47f7ab4597338b0e0aec6814ed0435adb9e90112"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.effective_addr_eq": {
+    "axioms": [
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "a1219cf8b7d0ac4f692c3ca98bd9298442bc327941847f87b21abf874dca44f7"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.effective_addr_toNat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "9ec48c49e68acc83907a8500a660d95df7b0447d582d97890215064d6e80a6ac"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.ferreth_addr_in_pma": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "bb08f9f6624429aad3655b37ff2e43fad813d37253ff5f2126ecdbb783cba424"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.ferreth_addr_not_clint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "bd3d784f4d4e70023b3e49639fbc6f2aac8c7bdfd584767dd99ef61e4bf44969"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.getLsbD_bv_append": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "52242a823898be8cd5253c742defda8dcebcb0792996784c10d9b1fdedac6ae6"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.mem_get?_insert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "2654eda3630e7c36073f1d5942743896fbcbaf88d51bdf16271cf767167b7a20"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.mem_get?_insert_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "252d401351e2edf9534f3cf2c650c4b8a5cf12aff4b605da2944a2e3ceca4102"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.mem_get?_insert_self": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "52ff92f0d038c163e3eab219e69048e51322e9ec8d1bf041dd6fa6846e7b299f"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.mem_read_ferreth_u64": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "7463b8eb7de24dcec1c9329344c9290707b8fe6dc382c8e40a16fccce3e3b7cb"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.mem_write_ferreth_u64": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "270a02b42bfe83f61d0dbaf7d3c9f44116ca0eab83efa52b8b9e77a453e33f4d"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.phys_access_check_ferreth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "976414bd91a4bd9aed1f7819a3e2ad7c9ed6ad9ecd4798fad02043d7ed995d15"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.range_subset_ferreth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "135b1e5d2b581e83f95e9da43cb1d08cf2801a72e9b71183f0640fda3498241e"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.readBytes_u64LE": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "9948d8cae3c6f14df8e53bc796f83b49bdf705fa882d3299d34f649a9b8699dd"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.reg_get?_insert_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "de1c6db2d67f274eee9ad60af9686adb3553abaa686d2218ffb89a2cd86cd1bf"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.reg_insert_overwrite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "30da1cabcb6d90c336e849f52f91557acc078ffeb3b988023f45cac78c330655"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.sign_extend_neg32": {
+    "axioms": [
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "203194a3a16f6261059f200656ad64603ab0812fac8634a08c533d7f6d60e342"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.translateAddr_machine_bare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "024f3346d70ecfe7735ed727ee528a90eb3ff7e214a8a74a32ca433b04f92d18"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.u64_reassemble_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "0a7f5b2b870d0c68ffcee93ae92211b53cd1d649568386cd1f7c4181a2d34eca"
+  },
+  "_private.SailRv64Spike.LimbNotTriplet.0.SailRv64Spike.LimbNotTriplet.writeBytes_u64LE": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "7f6592a49a67b8f9852d0b2a9a41c87edc13adc5a6efdb565219d0a875d7276f"
+  },
+  "evmNot": {
+    "kind": "definition",
+    "type_sha256": "e8eff29fadc93af4e9b2cd94118c559bbef69e394d5aaa64e5c38ae8727ea286",
+    "value_sha256": "fd7ffbf94635df3214ec0011e3881e4318b3f76b4ab483ebb3d4ea28e6ad1440"
+  },
+  "joinLimbs": {
+    "kind": "definition",
+    "type_sha256": "55aa4c70611b567044a22700bec83e3b745998f19d14f28e5999ef9c2cca4472",
+    "value_sha256": "28e69547b08a18cfaf4430e9c329060733f09ef0b97af9ccafa62a1062e02903"
+  },
+  "not_as_xor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "not_as_xor._native.bv_decide.ax_1_5",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": true,
+    "type_sha256": "09e2f457f98d898e376eb188ea7de33291a4bf10be9f761cef6c3cd20eb07270"
+  },
+  "not_as_xor_lemma": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "9fcb6a389d74e73ce04fb2be7d666c5e8089d0816b25446469341a0faea24fb6"
+  },
+  "not_expansion_equiv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "kind": "theorem",
+    "observational_only": false,
+    "type_sha256": "260d1994b1416b94a165437babe6844f2274762a2552df1b1a6bc249a4c4ace4"
+  },
+  "rv64Not": {
+    "kind": "definition",
+    "type_sha256": "4091276afdabb832e0bc38c522bc16772a4d4eacaacda21620bf7c9f14adbece",
+    "value_sha256": "acaa6a89caaa377d4e6dc3d5b6ccf34fa9a54ece3e95ca2d399210d056875fc1"
+  }
+}

@@ -1,0 +1,10 @@
+/.lake/
+/.toolchains/
+/.baseline/
+/.reproduction/
+/.reproduction-incomplete/
+/.cache/
+/vendor/
+/receipts/logs/
+/__pycache__/
+

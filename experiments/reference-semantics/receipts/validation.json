@@ -1,0 +1,51 @@
+{
+  "status": "pass",
+  "toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "tool_binary_sha256": {
+    "lean": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
+    "lake": "a0e516de0ba03a26cb90c80f06666022ef9de3f0943f8b26e9b902d229b43ebe",
+    "leantar": "97ddd119805f7d020bb823f818140b078eb37057b1b53174899c0d9aff0ea6c7",
+    "cadical": "0a68f0da82d2eab9d2300760ca976caaf695cf8678c2e2963f08896ff371285b"
+  },
+  "manifest_sha256": "b5082b0a5583d562a6034b1744781d0d564d486d04e0905fc349c6fdd7fcf6c6",
+  "baseline_declarations": 87,
+  "common_declarations": 88,
+  "hard_gated_theorems": 54,
+  "observational_theorems": 1,
+  "notimage_structural_theorems": 16,
+  "step_not_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "verified_local_statement_and_definition_hashes": 87,
+  "negative_and_positive_audit_tests": 7,
+  "cache_objects": 1110,
+  "cache_compressed_bytes": 84875826,
+  "cache_archive_inventory_sha256": "f1df29231f67de9dcd9a446a757293be2d7c68ff27e6f51b20bfc4ccd97fa92a",
+  "disk_budget_bytes": 21474836480,
+  "sampled_peak_allocated_bytes": 7074615296,
+  "published_isolation_preserved": true,
+  "locked_reproduction": {
+    "manifest_sha256": "b5082b0a5583d562a6034b1744781d0d564d486d04e0905fc349c6fdd7fcf6c6",
+    "declarations": 88,
+    "audit_matches_first_build": true,
+    "immutable_inputs_verified": true
+  },
+  "proof_compatibility_patches": 0,
+  "log_sha256": {
+    "baseline-build.log": "951eec3a0071251905fc9ca3f213616992f55d83e01795626289c89a033d80ea",
+    "cache-inventory.log": "a853e140161efeab22ff0b60fe76d460456d96e61d1f4d777dbae5c195a45763",
+    "cache-readiness.log": "d44e484a012cbfa2c2508fd7780509a3a64d4c6e4a85054705d4234bbbd6e0dd",
+    "common-build.log": "4efd04b942ca4ccefcd85355544235f0beb4392cf3e3d6a6d258b793d8bffe6a",
+    "direct-audit.log": "701af65d02a43fa4134e4014bcb6b30a9bed352d67deeb47172ad10eebd3d405",
+    "reproduction-build.log": "2678a5cf6a4daa0aac234858f6a968d894aea1c161c0b3325cfa1b108d895227",
+    "reproduction-cache-readiness.log": "8d2dd4ca4b9cc536507bc3ef478db41d52089512dd8935c8efe8d955391529b8",
+    "reproduction-cache-tool.log": "ab81549a8f1fe80a4dc2c1d7350b71bd1722d011d787d72da9c5d6c8fcab958f",
+    "reproduction-cache.log": "6cef829eb9dbebbc9d18e7fd40db2f955da79ce820c67158300c78f1de59a8d5",
+    "reproduction-driver.log": "1ed84e09d9e94483d793d231a1936a4436184943966d2b0eee001813f1a12e61",
+    "reproduction-up-to-date.log": "0a518db28685a1325eddecb742325b8194f4d3dcc97b8ae780424f9e973c3a00",
+    "reproduction-version.log": "a70ad095811b5394d865d0e71f071994acf9c20ff3d7057a9e8a806b3e98c974",
+    "sail-436-build.log": "9f44f471280f0b6a3f46a7c193d16c8b44ea1e2c006e96f38c33a74fb5347865"
+  }
+}
