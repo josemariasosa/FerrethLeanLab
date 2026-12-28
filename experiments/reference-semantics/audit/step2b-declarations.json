@@ -1,0 +1,305 @@
+{
+  "schema_version": 2,
+  "step": "2B",
+  "baseline_commit": "662f48c27bb3573ae530ea5ce2f16f678f100878",
+  "modules": [
+    "Bridge",
+    "Bridge.UInt256BitVec",
+    "SourceSemantics.A0NotArtifact",
+    "SourceSemantics.Not"
+  ],
+  "direct_imports": {
+    "Bridge": [
+      "Bridge.UInt256BitVec",
+      "Init"
+    ],
+    "Bridge.UInt256BitVec": [
+      "Ethereum.UInt256",
+      "Init"
+    ],
+    "SourceSemantics.A0NotArtifact": [
+      "Init"
+    ],
+    "SourceSemantics.Not": [
+      "Bridge",
+      "Ethereum.Theory.OpcodeLemmas",
+      "Init",
+      "SourceSemantics.A0NotArtifact"
+    ]
+  },
+  "local_source_files": {
+    "Bridge": "Bridge.lean",
+    "Bridge.UInt256BitVec": "Bridge/UInt256BitVec.lean",
+    "SourceSemantics.A0NotArtifact": "SourceSemantics/A0NotArtifact.lean",
+    "SourceSemantics.Not": "SourceSemantics/Not.lean"
+  },
+  "theorems": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.counterexample_lnot_ne_neg_zero",
+    "FerrethLeanLab.Bridge.UInt256BitVec.not_forall_toBitVec_lnot_eq_neg",
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_not",
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_toBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_lnot",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toNat_lnot",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toNat_ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toNat_toBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.uint256_size_eq_pow",
+    "_private.Bridge.UInt256BitVec.0.FerrethLeanLab.Bridge.UInt256BitVec.ofNat_toNat",
+    "FerrethLeanLab.SourceSemantics.a0_not_decode",
+    "FerrethLeanLab.SourceSemantics.a0_not_step",
+    "FerrethLeanLab.SourceSemantics.a0_not_step_bitvec",
+    "FerrethLeanLab.SourceSemantics.a0_not_step_negative_control"
+  ],
+  "definitions": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec",
+    "FerrethLeanLab.SourceSemantics.a0NotBytecode"
+  ],
+  "compiler_extras": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec._boxed",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec._boxed",
+    "FerrethLeanLab.SourceSemantics.a0NotBytecode._closed_0"
+  ],
+  "trace_imports": {
+    "Bridge": [
+      "Bridge.UInt256BitVec"
+    ],
+    "Bridge.UInt256BitVec": [
+      "Ethereum.UInt256"
+    ],
+    "SourceSemantics.A0NotArtifact": [],
+    "SourceSemantics.Not": [
+      "Ethereum.Theory.OpcodeLemmas",
+      "Bridge",
+      "SourceSemantics.A0NotArtifact"
+    ]
+  },
+  "expected_new_records": {
+    "FerrethLeanLab.SourceSemantics.a0NotBytecode": {
+      "module": "SourceSemantics.A0NotArtifact",
+      "kind": "definition",
+      "axioms": [],
+      "hard_gated": true,
+      "type_sha256": "84d27aed1b867c7a1f632294bde5f4134720c417d922a6e7deefa16a0e3cf356",
+      "value_sha256": "0407b42a76fe5ff57540c6235ae8ef5fe0bea27e626753a623f17ce53268f532"
+    },
+    "FerrethLeanLab.SourceSemantics.a0NotBytecode._closed_0": {
+      "module": "SourceSemantics.A0NotArtifact",
+      "kind": "compiler_extra",
+      "axioms": [],
+      "hard_gated": true,
+      "in_env": false
+    },
+    "FerrethLeanLab.SourceSemantics.a0_not_decode": {
+      "module": "SourceSemantics.Not",
+      "kind": "theorem",
+      "axioms": [
+        "propext"
+      ],
+      "hard_gated": true,
+      "type_sha256": "9168c587a0599b51250a2bd51b231e813d01c5cc4ac642ec12fc6a42183a9cc4"
+    },
+    "FerrethLeanLab.SourceSemantics.a0_not_step": {
+      "module": "SourceSemantics.Not",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "hard_gated": true,
+      "type_sha256": "57fc73d2d8b36ef8a8034305c6bbf0d1780cfe333a53a4cf04b3a2374178472d"
+    },
+    "FerrethLeanLab.SourceSemantics.a0_not_step_bitvec": {
+      "module": "SourceSemantics.Not",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "hard_gated": true,
+      "type_sha256": "93635ed359cb0326cbeefca8af1f3444e976c52851213680beee299f771a94ce"
+    },
+    "FerrethLeanLab.SourceSemantics.a0_not_step_negative_control": {
+      "module": "SourceSemantics.Not",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "hard_gated": true,
+      "type_sha256": "b79d7b8646be31ce58bd4cf939feb6efdc3c849f7cc05667496738c5541345d8"
+    }
+  },
+  "upstream_direct_imports": {
+    "Ethereum.Theory.OpcodeLemmas": [
+      "Init",
+      "Init",
+      "Ethereum.Semantics",
+      "Ethereum.UInt256",
+      "Ethereum.Data.Stack",
+      "Ethereum.Theory.GasLemmas"
+    ],
+    "Ethereum.Semantics": [
+      "Init",
+      "Init",
+      "Mathlib.Data.BitVec",
+      "Mathlib.Init",
+      "Mathlib.Data.Finmap",
+      "Mathlib.Data.List.Defs",
+      "Ethereum.Data.Stack",
+      "Ethereum.Maps.AccountMap",
+      "Ethereum.Maps.AccountMap",
+      "Ethereum.State",
+      "Ethereum.StateOps",
+      "Ethereum.State.AccountOps",
+      "Ethereum.State.ExecutionEnv",
+      "Ethereum.State.Substate",
+      "Ethereum.State.TransactionOps",
+      "Ethereum.Exception",
+      "Ethereum.Gas",
+      "Ethereum.GasConstants",
+      "Ethereum.Exception",
+      "Ethereum.Instr",
+      "Ethereum.PrecompiledContracts",
+      "Ethereum.PrimOps",
+      "Ethereum.Operations",
+      "Ethereum.Pretty",
+      "Ethereum.Wheels",
+      "Ethereum.EllipticCurves",
+      "Ethereum.UInt256",
+      "Ethereum.MachineState"
+    ],
+    "Ethereum.Instr": [
+      "Init",
+      "Init",
+      "Ethereum.Operations"
+    ],
+    "Ethereum.UInt256": [
+      "Init",
+      "Init",
+      "Init.Data.Nat.Div",
+      "Mathlib.Data.Nat.Basic",
+      "Mathlib.Data.Fin.Basic",
+      "Mathlib.Data.Vector.Basic",
+      "Mathlib.Algebra.Group.Defs",
+      "Mathlib.Algebra.GroupWithZero.Defs",
+      "Mathlib.Algebra.Ring.Basic",
+      "Mathlib.Algebra.Order.Floor.Defs",
+      "Mathlib.Algebra.Order.Floor.Ring",
+      "Mathlib.Algebra.Order.Floor.Semiring",
+      "Mathlib.Data.ZMod.Defs",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Ethereum.State": [
+      "Init",
+      "Init",
+      "Mathlib.Data.Finset.Basic",
+      "Ethereum.MachineState",
+      "Ethereum.State.ExecutionEnv",
+      "Ethereum.State.Substate",
+      "Ethereum.State.Account",
+      "Ethereum.State.Block",
+      "Ethereum.State.Substate",
+      "Ethereum.State.Transaction",
+      "Ethereum.Maps.AccountMap",
+      "Ethereum.UInt256",
+      "Ethereum.Wheels"
+    ],
+    "Ethereum.MachineState": [
+      "Init",
+      "Init",
+      "Batteries",
+      "Ethereum.Data.Stack",
+      "Ethereum.Maps.ByteMap",
+      "Ethereum.UInt256",
+      "Ethereum.Sat256",
+      "Batteries.Data.HashMap"
+    ],
+    "Ethereum.Sat256": [
+      "Init",
+      "Init",
+      "Ethereum.UInt256"
+    ],
+    "Ethereum.Fork": [
+      "Init",
+      "Init"
+    ],
+    "Ethereum.GasConstants": [
+      "Init",
+      "Init",
+      "Ethereum.UInt256"
+    ],
+    "Ethereum.Data.Stack": [
+      "Init",
+      "Init"
+    ],
+    "Ethereum.State.ExecutionEnv": [
+      "Init",
+      "Init",
+      "Ethereum.Wheels",
+      "Ethereum.UInt256",
+      "Ethereum.State.BlockHeader",
+      "Ethereum.Maps.AccountMap"
+    ]
+  },
+  "expected_upstream_records": {
+    "Ethereum.EVM.D_J": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "c740ebc8d2aefb70153fd4570a9d633acc4de9d1eb8177886df0caafa5a59021"
+    },
+    "Ethereum.EVM.Xstep": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "e5db2e88bd44f3e8d8f10a487dd0165f0c4fd027beb89f57e5f9c635a59d5873"
+    },
+    "Ethereum.EVM.decode": {
+      "axioms": [
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "02f3257144ee7cbf6786badf5aeec0bc03b81696f4d5d490f08c35322f10ef91"
+    },
+    "Ethereum.EVM.parseInstr": {
+      "axioms": [],
+      "kind": "definition",
+      "type_sha256": "809602b1d039539f7507f7396ca2002a9382dd8b2816a4d4fd3acc427d80cc34"
+    },
+    "Ethereum.EVM.step_not": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type_sha256": "3f305eaeda749b21c1c51304133a08a84bc1cbeae0349fb5fdd944562f3362f2"
+    },
+    "Ethereum.Sat256.subNat": {
+      "axioms": [],
+      "kind": "definition",
+      "type_sha256": "17990b6f776d061b5e4b758087b4ee6cbfb5ed03cea40a21924ef29bf2df89bf"
+    },
+    "Ethereum.UInt256.lnot": {
+      "axioms": [
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "dd11e5df88d398ad5a2c0966ec00476dc8abf8a67230fd2b7d713cd6c6984371"
+    },
+    "GasConstants.Gverylow": {
+      "axioms": [],
+      "kind": "definition",
+      "type_sha256": "bb14ce2f8d8de2bbc0c70a9c173a6ce590f46677aa8d70b525239ac1dfcdeb63"
+    }
+  }
+}

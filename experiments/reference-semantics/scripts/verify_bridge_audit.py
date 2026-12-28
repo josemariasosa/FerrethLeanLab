@@ -255,11 +255,15 @@ def validate_local_module_inventory(workspace=ROOT, *, check_oleans=True):
 
 
 def expected_resolved_inputs(workspace=ROOT):
+    return resolve_inputs(workspace, LOCAL_SOURCE_FILES)
+
+
+def resolve_inputs(workspace, source_files):
     workspace_real = workspace.resolve()
     lib_dir = workspace / ".lake/build/lib/lean"
     out = {}
-    for mod in EXPECTED_MODULES:
-        lean_path = _assert_regular_non_symlink(workspace / LOCAL_SOURCE_FILES[mod], workspace_real)
+    for mod, source_file in source_files.items():
+        lean_path = _assert_regular_non_symlink(workspace / source_file, workspace_real)
         olean_path = _assert_regular_non_symlink(lib_dir / (mod.replace(".", "/") + ".olean"), workspace_real)
         out[mod] = {
             "lean_realpath": str(lean_path),
@@ -271,13 +275,21 @@ def expected_resolved_inputs(workspace=ROOT):
 
 
 def validate_lake_traces(workspace=ROOT, resolved_inputs=None):
+    validate_compilation_traces(workspace, resolved_inputs, LOCAL_SOURCE_FILES, {
+        "Bridge": ["Bridge.UInt256BitVec"],
+        "Bridge.UInt256BitVec": ["Ethereum.UInt256"],
+    })
+
+
+def validate_compilation_traces(
+    workspace, resolved_inputs, source_files, expected_trace_imports, *,
+    package="ReferenceSemantics",
+    lean_args="#[--tstack=400000]",
+    expected_options=["-Dpp.unicode.fun=true"],
+):
     workspace_real = workspace.resolve()
     lib_dir = workspace / ".lake/build/lib/lean"
-    expected_trace_imports = {
-        "Bridge": "Bridge.UInt256BitVec",
-        "Bridge.UInt256BitVec": "Ethereum.UInt256",
-    }
-    for mod in EXPECTED_MODULES:
+    for mod, source_file in source_files.items():
         rel_stem = mod.replace(".", "/")
         trace_path = _assert_regular_non_symlink(lib_dir / (rel_stem + ".trace"), workspace_real)
         olean_hash_path = _assert_regular_non_symlink(lib_dir / (rel_stem + ".olean.hash"), workspace_real)
@@ -297,7 +309,7 @@ def validate_lake_traces(workspace=ROOT, resolved_inputs=None):
         if len(lean_entries) != 1:
             raise RuntimeError(f"expected exactly one compiled .lean source in trace for {mod}: {lean_entries}")
         compiled_src = pathlib.Path(lean_entries[0]).resolve()
-        expected_src = (workspace / LOCAL_SOURCE_FILES[mod]).resolve()
+        expected_src = (workspace / source_file).resolve()
         if compiled_src != expected_src:
             raise RuntimeError(
                 f"Lake compiled unexpected source for {mod}: compiled={compiled_src}, expected={expected_src}"
@@ -309,20 +321,28 @@ def validate_lake_traces(workspace=ROOT, resolved_inputs=None):
             raise RuntimeError(f"Lake trace missing pinned Lean revision for {mod}")
         if f"Module.name: {mod}" not in by_key:
             raise RuntimeError(f"Lake trace module name mismatch for {mod}")
-        if "Package.id?: (some ReferenceSemantics)" not in by_key:
+        if f"Package.id?: (some {package})" not in by_key:
             raise RuntimeError(f"Lake trace package mismatch for {mod}")
-        if "Module.leanArgs: #[--tstack=400000]" not in by_key:
+        if f"Module.leanArgs: {lean_args}" not in by_key:
             raise RuntimeError(f"Lake trace leanArgs mismatch for {mod}")
         opts = by_key.get("options")
-        if not isinstance(opts, list) or [o[0] for o in opts if isinstance(o, list) and o] != ["-Dpp.unicode.fun=true"]:
+        if expected_options == [] and opts == "00000000000006bb":
+            opts = []
+        if not isinstance(opts, list) or [o[0] for o in opts if isinstance(o, list) and o] != expected_options:
             raise RuntimeError(f"Lake trace lean options mismatch for {mod}: {opts!r}")
 
         deps = dict(by_key.get("deps", []))
-        imp_entries = [e[0] for e in deps.get("imports", []) if isinstance(e, list) and e]
-        expected_imp = expected_trace_imports[mod]
+        imports = deps.get("imports", [])
+        # Lake records the empty import set as its empty dependency hash.
+        if expected_trace_imports[mod] == [] and imports == "00000000000006bb":
+            imports = []
+        if not isinstance(imports, list):
+            raise RuntimeError(f"malformed Lake trace imports for {mod}")
+        imp_entries = [e[0] for e in imports if isinstance(e, list) and e]
         expected_imp_keys = [
-            f"{expected_imp} transitive imports (legacy)",
-            f"{expected_imp}:importAllArts",
+            key
+            for expected_imp in expected_trace_imports[mod]
+            for key in (f"{expected_imp} transitive imports (legacy)", f"{expected_imp}:importAllArts")
         ]
         if imp_entries != expected_imp_keys:
             raise RuntimeError(
@@ -442,6 +462,20 @@ def verify_evidence(
     expected_inputs=None,
     workspace=ROOT,
 ):
+    if expected_inputs is None:
+        expected_inputs = expected_resolved_inputs(workspace)
+    return verify_inventory_evidence(
+        audit_text, build_text, build_rc=build_rc, audit_rc=audit_rc,
+        expected_nonce=expected_nonce, expected_inputs=expected_inputs,
+        inventory=DECLARATIONS,
+    )
+
+
+def verify_inventory_evidence(
+    audit_text, build_text, *, expected_nonce, expected_inputs, inventory,
+    build_rc=0, audit_rc=0,
+):
+    """Validate live audit evidence for a caller's fixed, versioned inventory."""
     verify_policy()
     validate_build_log(build_text, build_rc)
     if type(audit_rc) is not int or audit_rc != 0:
@@ -450,19 +484,16 @@ def verify_evidence(
         raise RuntimeError("empty audit log")
     if not isinstance(expected_nonce, str) or not expected_nonce:
         raise RuntimeError("non-empty audit nonce is required")
-    if expected_inputs is None:
-        expected_inputs = expected_resolved_inputs(workspace)
-
-    expected_theorems = set(DECLARATIONS["theorems"])
-    expected_defs = set(DECLARATIONS["definitions"])
-    expected_extras = set(DECLARATIONS["compiler_extras"])
+    expected_theorems = set(inventory["theorems"])
+    expected_defs = set(inventory["definitions"])
+    expected_extras = set(inventory["compiler_extras"])
 
     meta = None
     end_marker = None
     records = {}
     extras = {}
-    per_module_consts = {m: 0 for m in EXPECTED_MODULES}
-    per_module_extras = {m: 0 for m in EXPECTED_MODULES}
+    per_module_consts = {m: 0 for m in inventory['modules']}
+    per_module_extras = {m: 0 for m in inventory['modules']}
 
     for line in audit_text.splitlines():
         if re.match(r"^(?:error:|.*:\d+:\d+: error:)", line):
@@ -485,21 +516,21 @@ def verify_evidence(
                 raise RuntimeError(f"unexpected Lean revision in audit: {meta['lean_githash']}")
             if meta["nonce"] != expected_nonce:
                 raise RuntimeError("audit nonce mismatch (possible stale replay)")
-            if meta["local_modules"] != EXPECTED_MODULES:
+            if meta["local_modules"] != inventory['modules']:
                 raise RuntimeError(
                     f"unexpected local module inventory: actual={meta['local_modules']!r}, "
-                    f"expected={EXPECTED_MODULES!r}"
+                    f"expected={inventory['modules']!r}"
                 )
-            if meta["direct_imports"] != EXPECTED_IMPORTS:
+            if meta["direct_imports"] != inventory['direct_imports']:
                 raise RuntimeError(
                     f"unexpected direct imports: actual={meta['direct_imports']!r}, "
-                    f"expected={EXPECTED_IMPORTS!r}"
+                    f"expected={inventory['direct_imports']!r}"
                 )
             if meta["resolved_inputs"] != expected_inputs:
                 raise RuntimeError(
                     "resolved compilation inputs (canonical source/olean paths or SHA-256s) mismatch"
                 )
-            if not isinstance(meta["modules"], dict) or set(meta["modules"]) != set(EXPECTED_MODULES):
+            if not isinstance(meta["modules"], dict) or set(meta["modules"]) != set(inventory['modules']):
                 raise RuntimeError(f"unexpected audited module set: {meta['modules']!r}")
             for mod_name, counts in meta["modules"].items():
                 if (not isinstance(counts, dict)

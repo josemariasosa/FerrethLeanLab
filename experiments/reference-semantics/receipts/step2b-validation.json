@@ -1,0 +1,359 @@
+{
+  "accepted_step2a_records_matched": 15,
+  "allocated_bytes": 7079190528,
+  "artifact_binding": {
+    "artifacts_sha256": {
+      "artifacts/not/not.bin": "039478eb6c4a3cc554da09877b465c8e800d9dd75b6efb1a7f6fde799397fa2f",
+      "artifacts/not/not.disasm-crosscheck.json": "89f663a9637eb5923cf2f829f5d8b4f86faf00f32fc8a0e6fe7af77ed4522574",
+      "artifacts/not/not.elf": "d2cdf53431bc7f33cb66bbc47a8f686073386596f7b4969ae73f4e4aa9174686",
+      "artifacts/not/not.ferreth.asm": "11267d66ad9a5c19c5e75e733b817638dc613eabeacfc91228ae2b45ff540aab",
+      "artifacts/not/not.llvm-objdump.txt": "e7cf802b03f38a4a6f3f32d919d49af91bc0688bb2b1d573b23ebed794885510",
+      "artifacts/not/not.manifest.json": "285483efb2feb91643e1e72ed04aefb36af10f5bc6b9e4a93cf3715775238c66",
+      "artifacts/not/not_body.bin": "45f00fb1f0f04cfaa6876c6447e997c0620d3e8af8e8ae9d8b866cc0d8bfd628",
+      "artifacts/not/not_fragment.bin": "46db0dee4b02a80fd9ecb5146a7478fed8fbce09f29efc1844a90d6525036df7"
+    },
+    "checkpoint": "e3380e6dfad3b4014e378c13a3e918c31bd78fc2",
+    "compiler_repo_head": "6da2664192920d01cc35aeadbcbb697e19521b6c",
+    "evm_bytecode_hex": "19",
+    "lean_source": "SourceSemantics/A0NotArtifact.lean",
+    "lean_source_sha256": "7306d00147ba52a3997c11acd5bd5209b20c98dd3b846dd7e4190d1f48d9400f",
+    "manifest_path": "artifacts/not/not.manifest.json",
+    "manifest_sha256": "285483efb2feb91643e1e72ed04aefb36af10f5bc6b9e4a93cf3715775238c66",
+    "opcode": "NOT",
+    "strategy": "A0"
+  },
+  "audit_log_sha256": "8bc043e4e53656fb7762024d3791849a16f414a42090686c7c05769462034462",
+  "baseline_commit": "662f48c27bb3573ae530ea5ce2f16f678f100878",
+  "build_log_sha256": "92b28e6c4be47d99f920ac82fb5e40ad9c357750469e7eb7e8ac2d417275faf9",
+  "cache_objects": 1110,
+  "compiler_generated_extras": 3,
+  "direct_imports": {
+    "Bridge": [
+      "Bridge.UInt256BitVec",
+      "Init"
+    ],
+    "Bridge.UInt256BitVec": [
+      "Ethereum.UInt256",
+      "Init"
+    ],
+    "SourceSemantics.A0NotArtifact": [
+      "Init"
+    ],
+    "SourceSemantics.Not": [
+      "Bridge",
+      "Ethereum.Theory.OpcodeLemmas",
+      "Init",
+      "SourceSemantics.A0NotArtifact"
+    ]
+  },
+  "disk_budget_bytes": 21474836480,
+  "external_repo_heads": {
+    "ferreth_head": "9ffb37c695ac76bbe9efd98b40b60d9a69b17631",
+    "ferrum_head": "bc15c63a2fadc2b9c74c4f42c1807eec948ca644"
+  },
+  "generated_audit_sha256": "24552ba8b076ce68b4e7f348c7c1019477ddedb31698e30fd4be71ca754588ff",
+  "hard_gated_definitions": 3,
+  "hard_gated_theorems": 15,
+  "inventory_schema_version": 2,
+  "local_compilation_traces": {
+    "Bridge": {
+      "lake_olean_hash": "da428472b876139d",
+      "olean_hash_file_sha256": "62382b614596fb2ac10ecada0163b0e0379ff42d5ed8f68762729f0dc22529fb",
+      "trace_path": ".lake/build/lib/lean/Bridge.trace",
+      "trace_sha256": "5c63fcabbee5df56a9a603613982db4c7e9f582fb09732960c1faa59aa6f0870"
+    },
+    "Bridge.UInt256BitVec": {
+      "lake_olean_hash": "b9680613087d089c",
+      "olean_hash_file_sha256": "74010b791fae8257b397a2eaf3a7320b37db0542561ec29e5c92d9c6c46bb697",
+      "trace_path": ".lake/build/lib/lean/Bridge/UInt256BitVec.trace",
+      "trace_sha256": "6070c5baf9e56e49ba13747b0876ba8d252e3c9c3ced56a4591e3bda94ce4706"
+    },
+    "SourceSemantics.A0NotArtifact": {
+      "lake_olean_hash": "d53379516667306c",
+      "olean_hash_file_sha256": "a8d3ac8f9e271eb40f087d5997b43e5da1821cc9f66b0b89066064cfa314f443",
+      "trace_path": ".lake/build/lib/lean/SourceSemantics/A0NotArtifact.trace",
+      "trace_sha256": "05e3fa3d793d586efdc0c34771b3420e00ec3320a95a22a08f8813ba410e35ef"
+    },
+    "SourceSemantics.Not": {
+      "lake_olean_hash": "05ec14224d945691",
+      "olean_hash_file_sha256": "f47f55ef0a3bf63427ef9e9f24df33a348e7f0c5546747ecd68c404b3e1c1153",
+      "trace_path": ".lake/build/lib/lean/SourceSemantics/Not.trace",
+      "trace_sha256": "e1ea4ee4e155d3f7f0337c03ecbf7929de42a5744809e84b1a79bfe16338c1c5"
+    }
+  },
+  "local_modules": [
+    "Bridge",
+    "Bridge.UInt256BitVec",
+    "SourceSemantics.A0NotArtifact",
+    "SourceSemantics.Not"
+  ],
+  "manifest_sha256": "b5082b0a5583d562a6034b1744781d0d564d486d04e0905fc349c6fdd7fcf6c6",
+  "observational_theorems": 0,
+  "original_4371_files_count": 866,
+  "original_4371_files_sha256": "74e5472eb11e3ab64267d7f52968419161a5127abc7593762a66354dc8d2829f",
+  "resolved_inputs": {
+    "Bridge": {
+      "lean_path": "Bridge.lean",
+      "lean_sha256": "d4a7b83db4323495e4b54689745fefe05eafe668cbf738dc7ed6c1b0324e8c26",
+      "olean_path": ".lake/build/lib/lean/Bridge.olean",
+      "olean_sha256": "4b5c0337eec95f860204f9d6a0037a33059986a64d5ec5d15675efab5a8e640d"
+    },
+    "Bridge.UInt256BitVec": {
+      "lean_path": "Bridge/UInt256BitVec.lean",
+      "lean_sha256": "de2a78117afbc38d3f614c2cf29d3110324358607c3c5851618f2c100e01a53b",
+      "olean_path": ".lake/build/lib/lean/Bridge/UInt256BitVec.olean",
+      "olean_sha256": "484cfa43809a63f9246f6ab8a76be77e9585342a14e58f1cc7bcd5d6657a8c36"
+    },
+    "SourceSemantics.A0NotArtifact": {
+      "lean_path": "SourceSemantics/A0NotArtifact.lean",
+      "lean_sha256": "7306d00147ba52a3997c11acd5bd5209b20c98dd3b846dd7e4190d1f48d9400f",
+      "olean_path": ".lake/build/lib/lean/SourceSemantics/A0NotArtifact.olean",
+      "olean_sha256": "2e8496d64901527754814605b3f0c63dc0eb5f372093671d5cdeea2c57970eb3"
+    },
+    "SourceSemantics.Not": {
+      "lean_path": "SourceSemantics/Not.lean",
+      "lean_sha256": "fc8fa43de0e5f6886e56b0d8b6b0986807ec05741168e117e87da648e2e7dc51",
+      "olean_path": ".lake/build/lib/lean/SourceSemantics/Not.olean",
+      "olean_sha256": "a1566ab2ca52058f3e45e472566a38e26df63be4e21fcd81e4aacea391c37cb3"
+    }
+  },
+  "source_and_audit_sha256": {
+    ".lake/packages/evmlean/Ethereum/Data/Stack.lean": "54bd296d0b08c89f805a077e2e3802a7ddf1ff81efd607f76dcbfb9ecd839b97",
+    ".lake/packages/evmlean/Ethereum/Fork.lean": "d86944673ec8ac0da95a8c3f6624abc249251f7d08b8e4ab5066dc742abb3370",
+    ".lake/packages/evmlean/Ethereum/GasConstants.lean": "9c12a2fcedbaf131bea3a25466c77616b145daa0b829f62cc4685b9099d58faa",
+    ".lake/packages/evmlean/Ethereum/Instr.lean": "7853aa55029591d6d36f454036da6e134c00260e56c6632c5303e6cadd83f376",
+    ".lake/packages/evmlean/Ethereum/MachineState.lean": "93756d8bcd74c8bee84f64ea0c90b7b9af2c2146ef2cf289ba4bca0bdf6f00c1",
+    ".lake/packages/evmlean/Ethereum/Sat256.lean": "3826dcd702c5a01caa4d74ceb1e34e17f1b70efe023783fb99d6086a9321319a",
+    ".lake/packages/evmlean/Ethereum/Semantics.lean": "415fed414f36330bf0d2ae4df1a4e5fc2d227161099e8d9af53cea0a6734d2ba",
+    ".lake/packages/evmlean/Ethereum/State.lean": "c5f57bebcb89574d1e27ed8b48c29865273d3310eef253762cef141cf08b37a8",
+    ".lake/packages/evmlean/Ethereum/State/ExecutionEnv.lean": "e30b47a8205bea5627ca45611e9868635b8de74800cd99c57bf3bd82bf8bd60f",
+    ".lake/packages/evmlean/Ethereum/Theory/OpcodeLemmas.lean": "403b2189cbc37d62ba91f74fea2cf0a77260f5ae576e1fbf713426fa78264449",
+    ".lake/packages/evmlean/Ethereum/UInt256.lean": "3834a20d2cca27f772289136b47dec449c907ef2b0797ccdc4042c8c14df0e60",
+    "Bridge.lean": "d4a7b83db4323495e4b54689745fefe05eafe668cbf738dc7ed6c1b0324e8c26",
+    "Bridge/UInt256BitVec.lean": "de2a78117afbc38d3f614c2cf29d3110324358607c3c5851618f2c100e01a53b",
+    "PROVENANCE.json": "7e404b5c5db57dd85c70f7d5f9fe96b1f78d98a7f5ad1de264b5b8b12687c689",
+    "SourceSemantics/A0NotArtifact.lean": "7306d00147ba52a3997c11acd5bd5209b20c98dd3b846dd7e4190d1f48d9400f",
+    "SourceSemantics/Not.lean": "fc8fa43de0e5f6886e56b0d8b6b0986807ec05741168e117e87da648e2e7dc51",
+    "audit/axiom-policy.json": "3a8653699a7d9184aad3083e2608ce0dccc9fc93cb72f11d6cb549f8c7d5e2b0",
+    "audit/declarations.json": "1b9b79a10df3dec8aa733f36c47f185db7c94768c44fb1d141765b65d54dbbfc",
+    "audit/statements.json": "e2fac7616844334cd3ef58eafa2cdf131aa38c964d343f54c1db75bdcdcaf809",
+    "audit/step2a-declarations.json": "8744a28e881d5f43a225f64b2fb64ab8ac6c1e9876ef1d5eda2f7f1dc94e1f4e",
+    "audit/step2b-declarations.json": "c419da1a6f4357ccae16d29823bc81c1a1844763c280294be177d9dfcc0035d8",
+    "lake-manifest.json": "b5082b0a5583d562a6034b1744781d0d564d486d04e0905fc349c6fdd7fcf6c6",
+    "lakefile.step2b.toml": "4b38c16d236c4a1e4d24ee83710c93fed897ceb80f1e45a9bb5bb6eb3ce0b5cf",
+    "lakefile.toml": "6d47a1cba02162ccb5b43e328d74ea31306a4ca05f44f3ca3b7db4fc24c75f7c",
+    "lean-toolchain": "8f18f6f078c06aa46d7cf46c08221ff1c7e71062b5a6562135c6d79ddaed7240",
+    "receipts/cache-archives.json": "f1df29231f67de9dcd9a446a757293be2d7c68ff27e6f51b20bfc4ccd97fa92a",
+    "receipts/isolation-before.json": "1eccfcfab0be396e4af01eeeb3e9d98965eaf4dc69a990fce317b27dd848e2a6",
+    "receipts/source-inputs.json": "4437565f6d5784330d334cca52cd2ad1efc7711432e1d3badac0c11adb7c2c37",
+    "receipts/step2a-bridge-audit.json": "3b4c2be2beec755195cf64c9cd26e4afbc8bdd4ea54069ed5f1fb66ebc5b63fd",
+    "receipts/step2a-validation.json": "b05c7bbd95b26f253e470264f3332b842e9554eed3513a0aa33c24aa5eaf6c4d",
+    "receipts/target-audit.json": "4a22c8964b9be8d5020cf9971213b37c23e30ade4d28575a61beb8549eaab620",
+    "scripts/AuditBridge.lean": "cb6ac03999997a3075625cec6aee14f107fe5403f7037cffaa60a80f41378a10",
+    "scripts/AuditStep2BInputs.lean": "50462195db7d71b3b6937874d517d36a75a88e9e800420b50209e4b529330d09",
+    "scripts/budget_run.py": "3923e38e1b12bcfd098d6f82d946a569a57d0eedb0fff7b8f3d35e135697cabb",
+    "scripts/cache_preflight.py": "d5a9f259299595a268965abfea0327354de903bee9f1534b3ed9e5d886c198f9",
+    "scripts/prepare_sources.py": "da307fabe89410fa06183b1ba427ba0648ca81297e133bf6108de84cf187b42c",
+    "scripts/verify_audit.py": "95ef3d628b47fbaff4e575e1e6cbad73393066943c9ee6af005755c9abd90112",
+    "scripts/verify_bridge_audit.py": "643a88725573018ef4dab6b6782c21a2c5bac445ebbbfa2edc4407b235531a9e",
+    "scripts/verify_dependencies.py": "79f06a2b18cc4d86c41531e6ab9153e82f7f6602c67146b99dcbba891c342bb2",
+    "scripts/verify_step2b_audit.py": "d8cbd4771aedfcfe81dc6f894987a7a75c492d574d5d1e19fe98bd4e482af243"
+  },
+  "status": "pass",
+  "step": "2B",
+  "toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "upstream_axioms": {
+    "Ethereum.EVM.D_J": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "c740ebc8d2aefb70153fd4570a9d633acc4de9d1eb8177886df0caafa5a59021"
+    },
+    "Ethereum.EVM.Xstep": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "e5db2e88bd44f3e8d8f10a487dd0165f0c4fd027beb89f57e5f9c635a59d5873"
+    },
+    "Ethereum.EVM.decode": {
+      "axioms": [
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "02f3257144ee7cbf6786badf5aeec0bc03b81696f4d5d490f08c35322f10ef91"
+    },
+    "Ethereum.EVM.parseInstr": {
+      "axioms": [],
+      "kind": "definition",
+      "type_sha256": "809602b1d039539f7507f7396ca2002a9382dd8b2816a4d4fd3acc427d80cc34"
+    },
+    "Ethereum.EVM.step_not": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type_sha256": "3f305eaeda749b21c1c51304133a08a84bc1cbeae0349fb5fdd944562f3362f2"
+    },
+    "Ethereum.Sat256.subNat": {
+      "axioms": [],
+      "kind": "definition",
+      "type_sha256": "17990b6f776d061b5e4b758087b4ee6cbfb5ed03cea40a21924ef29bf2df89bf"
+    },
+    "Ethereum.UInt256.lnot": {
+      "axioms": [
+        "propext"
+      ],
+      "kind": "definition",
+      "type_sha256": "dd11e5df88d398ad5a2c0966ec00476dc8abf8a67230fd2b7d713cd6c6984371"
+    },
+    "GasConstants.Gverylow": {
+      "axioms": [],
+      "kind": "definition",
+      "type_sha256": "bb14ce2f8d8de2bbc0c70a9c173a6ce590f46677aa8d70b525239ac1dfcdeb63"
+    }
+  },
+  "upstream_compilation_traces": {
+    "Ethereum.Data.Stack": {
+      "lake_olean_hash": "ab553c2f05345fb6",
+      "olean_hash_file_sha256": "f1801da71cd8f1a00c219a043d55d61778cc3a3efe965c7c97073c7b2d7bada6",
+      "trace_path": ".lake/build/lib/lean/Ethereum/Data/Stack.trace",
+      "trace_sha256": "ce954dca8dc02bdebe883da9b6c9073c641d84e432a3987f40523fbc4f72ed41"
+    },
+    "Ethereum.Fork": {
+      "lake_olean_hash": "85202517053500df",
+      "olean_hash_file_sha256": "4932acbc6ced88ab193f2dc40ad6fb37c180d6d1755c00178cdb77e19e877dc3",
+      "trace_path": ".lake/build/lib/lean/Ethereum/Fork.trace",
+      "trace_sha256": "d0565fefe394eda3d538edf5affa8b8182e847dcefd0bb5cfa4c90f165537cf7"
+    },
+    "Ethereum.GasConstants": {
+      "lake_olean_hash": "b1a872c9e965e083",
+      "olean_hash_file_sha256": "38a08eede6804d649de95a64dabb851f1a8497d3c70949dd0c09e05581d51705",
+      "trace_path": ".lake/build/lib/lean/Ethereum/GasConstants.trace",
+      "trace_sha256": "f45d20926062e0cba23c1d67691f0fc8e3521662aebd747b00dda84195514068"
+    },
+    "Ethereum.Instr": {
+      "lake_olean_hash": "878f45465df323a5",
+      "olean_hash_file_sha256": "f7efa6c7f926751c08368987c806a4a0b65cc2d6cbf6abbe4d59b4508822819e",
+      "trace_path": ".lake/build/lib/lean/Ethereum/Instr.trace",
+      "trace_sha256": "bc731f6e7fe05203e9c0b6d05742d68620f97a2894efad793c1d035d2a12d5d5"
+    },
+    "Ethereum.MachineState": {
+      "lake_olean_hash": "e68e901499f8644a",
+      "olean_hash_file_sha256": "635e2e99ac30e491b94e4b26e0b322f5ba2bbb9b4059c803e5ccff12739e14f8",
+      "trace_path": ".lake/build/lib/lean/Ethereum/MachineState.trace",
+      "trace_sha256": "b2c4ea680a6afe9251d1bfc3a697f46db238898b153c4c0da2093cbb4a93043f"
+    },
+    "Ethereum.Sat256": {
+      "lake_olean_hash": "06ce924dc1665e56",
+      "olean_hash_file_sha256": "528bfb84f9a1e30946399ded9a393cce8bfb6da3042ad0ec274372a0ded9ab40",
+      "trace_path": ".lake/build/lib/lean/Ethereum/Sat256.trace",
+      "trace_sha256": "354c038da7ff511729202cb90f6a7ef33ccfe97a0af2f176ec979d6be5154ac5"
+    },
+    "Ethereum.Semantics": {
+      "lake_olean_hash": "b99d0c4b6d74927d",
+      "olean_hash_file_sha256": "db2cc876dd1416b23cf2f40d1b9b4d070d27ac4dc35bc3f9bd39097a83a8cd41",
+      "trace_path": ".lake/build/lib/lean/Ethereum/Semantics.trace",
+      "trace_sha256": "df444d6eeeffbf6d1ed6a013b24b55105fcece3e5e516bf29a4b4383c65297c1"
+    },
+    "Ethereum.State": {
+      "lake_olean_hash": "31ad2bddde1c91b7",
+      "olean_hash_file_sha256": "896d53c115ee8cbedfaa382d2d767d4ef574140c5f6f914122169962da153a5a",
+      "trace_path": ".lake/build/lib/lean/Ethereum/State.trace",
+      "trace_sha256": "f24780e16ac15d987d8fea011f5ff87b3c156cf869e1bad2703a19e37b20c19c"
+    },
+    "Ethereum.State.ExecutionEnv": {
+      "lake_olean_hash": "175bf400641f753b",
+      "olean_hash_file_sha256": "e8837477d722ed6d4a8ede3dd092c7d4bb75be4f11cd00bf8448959bbf70208d",
+      "trace_path": ".lake/build/lib/lean/Ethereum/State/ExecutionEnv.trace",
+      "trace_sha256": "52ab2e1374d3fd2c541ecfd96ecfab3ae0013925de26265a6ae9f2ac1b73eabb"
+    },
+    "Ethereum.Theory.OpcodeLemmas": {
+      "lake_olean_hash": "71481776babe868e",
+      "olean_hash_file_sha256": "5c66865028df9d7c273d80a1ce29283c26786ceb1eea422654900671ab2129a6",
+      "trace_path": ".lake/build/lib/lean/Ethereum/Theory/OpcodeLemmas.trace",
+      "trace_sha256": "74978a9a8798bccca1537b33d3c5bc4a206e4e65f3a7c2193e5ff95cb763062f"
+    },
+    "Ethereum.UInt256": {
+      "lake_olean_hash": "2e5153e4fa2d4bd9",
+      "olean_hash_file_sha256": "3d1f877c1bcb95014e6a242f87a681fc76df55d5703da497cc2bd00a6ccfe790",
+      "trace_path": ".lake/build/lib/lean/Ethereum/UInt256.trace",
+      "trace_sha256": "9ec6c414acca3b0244aef7d0eedea7492e23bea98e6fe43c863d69a24070b4d2"
+    }
+  },
+  "upstream_package_root": ".lake/packages/evmlean",
+  "upstream_resolved_inputs": {
+    "Ethereum.Data.Stack": {
+      "lean_path": "Ethereum/Data/Stack.lean",
+      "lean_sha256": "54bd296d0b08c89f805a077e2e3802a7ddf1ff81efd607f76dcbfb9ecd839b97",
+      "olean_path": ".lake/build/lib/lean/Ethereum/Data/Stack.olean",
+      "olean_sha256": "685ca6965d49309dfd753a5a059011ca47a96228c3122f7e280f65a677e6b6d2"
+    },
+    "Ethereum.Fork": {
+      "lean_path": "Ethereum/Fork.lean",
+      "lean_sha256": "d86944673ec8ac0da95a8c3f6624abc249251f7d08b8e4ab5066dc742abb3370",
+      "olean_path": ".lake/build/lib/lean/Ethereum/Fork.olean",
+      "olean_sha256": "d0634f1fdca34114b9784b617fc6bf935cb7f82506757a2068708a9f980a17e4"
+    },
+    "Ethereum.GasConstants": {
+      "lean_path": "Ethereum/GasConstants.lean",
+      "lean_sha256": "9c12a2fcedbaf131bea3a25466c77616b145daa0b829f62cc4685b9099d58faa",
+      "olean_path": ".lake/build/lib/lean/Ethereum/GasConstants.olean",
+      "olean_sha256": "edf7a02d8a5c3a9c2e6964fef9e3146a7a84a85eea0e37cc13b2b1d08724e182"
+    },
+    "Ethereum.Instr": {
+      "lean_path": "Ethereum/Instr.lean",
+      "lean_sha256": "7853aa55029591d6d36f454036da6e134c00260e56c6632c5303e6cadd83f376",
+      "olean_path": ".lake/build/lib/lean/Ethereum/Instr.olean",
+      "olean_sha256": "5f7fbbc4cc30a901bdcea66079b322705e98258a571fd5ae273b35aab222c4a8"
+    },
+    "Ethereum.MachineState": {
+      "lean_path": "Ethereum/MachineState.lean",
+      "lean_sha256": "93756d8bcd74c8bee84f64ea0c90b7b9af2c2146ef2cf289ba4bca0bdf6f00c1",
+      "olean_path": ".lake/build/lib/lean/Ethereum/MachineState.olean",
+      "olean_sha256": "2f77aa10c634277157d79277d41103d696e7557788b92055dc56af0447b74d50"
+    },
+    "Ethereum.Sat256": {
+      "lean_path": "Ethereum/Sat256.lean",
+      "lean_sha256": "3826dcd702c5a01caa4d74ceb1e34e17f1b70efe023783fb99d6086a9321319a",
+      "olean_path": ".lake/build/lib/lean/Ethereum/Sat256.olean",
+      "olean_sha256": "172f685674007046356a20c9ff3dfef8ab7d262aa888d8c5b92eb7f41eb50141"
+    },
+    "Ethereum.Semantics": {
+      "lean_path": "Ethereum/Semantics.lean",
+      "lean_sha256": "415fed414f36330bf0d2ae4df1a4e5fc2d227161099e8d9af53cea0a6734d2ba",
+      "olean_path": ".lake/build/lib/lean/Ethereum/Semantics.olean",
+      "olean_sha256": "77c583069313c92733f4cf64967ba88b872843d3efa199885eb9f2b1231a722e"
+    },
+    "Ethereum.State": {
+      "lean_path": "Ethereum/State.lean",
+      "lean_sha256": "c5f57bebcb89574d1e27ed8b48c29865273d3310eef253762cef141cf08b37a8",
+      "olean_path": ".lake/build/lib/lean/Ethereum/State.olean",
+      "olean_sha256": "6faa1ddf5e27ad25a33b883333013c0c3383e4c2de463e4b7d950510f41a7371"
+    },
+    "Ethereum.State.ExecutionEnv": {
+      "lean_path": "Ethereum/State/ExecutionEnv.lean",
+      "lean_sha256": "e30b47a8205bea5627ca45611e9868635b8de74800cd99c57bf3bd82bf8bd60f",
+      "olean_path": ".lake/build/lib/lean/Ethereum/State/ExecutionEnv.olean",
+      "olean_sha256": "b0a454300842f63e2233659c055588eaed753b19266d3b63e9086b8c35bc48bb"
+    },
+    "Ethereum.Theory.OpcodeLemmas": {
+      "lean_path": "Ethereum/Theory/OpcodeLemmas.lean",
+      "lean_sha256": "403b2189cbc37d62ba91f74fea2cf0a77260f5ae576e1fbf713426fa78264449",
+      "olean_path": ".lake/build/lib/lean/Ethereum/Theory/OpcodeLemmas.olean",
+      "olean_sha256": "7aa9c308f22544f9df2d0fb1714c49ec6de1db919ea069740e37d2b2a6962039"
+    },
+    "Ethereum.UInt256": {
+      "lean_path": "Ethereum/UInt256.lean",
+      "lean_sha256": "3834a20d2cca27f772289136b47dec449c907ef2b0797ccdc4042c8c14df0e60",
+      "olean_path": ".lake/build/lib/lean/Ethereum/UInt256.olean",
+      "olean_sha256": "77d70dfb73d15aa5b14f7edc1ef414023a443190be8d09d70b29cbaa46553019"
+    }
+  }
+}

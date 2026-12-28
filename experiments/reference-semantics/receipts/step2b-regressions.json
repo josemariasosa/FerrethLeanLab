@@ -1,0 +1,70 @@
+{
+  "baseline_commit": "662f48c27bb3573ae530ea5ce2f16f678f100878",
+  "inventory_schema_version": 2,
+  "review_corrections": {
+    "canonical_policy_and_disjoint_step2a_records": "pass",
+    "compiled_inventory_and_isolated_workspace": "pass",
+    "reviewed_files_byte_identical_sha256": {
+      "SourceSemantics/A0NotArtifact.lean": "7306d00147ba52a3997c11acd5bd5209b20c98dd3b846dd7e4190d1f48d9400f",
+      "SourceSemantics/Not.lean": "fc8fa43de0e5f6886e56b0d8b6b0986807ec05741168e117e87da648e2e7dc51",
+      "receipts/step2b-source-audit.json": "dd4d96f254537097aa53ac4a3a0a9d6c909c6b7167d57e97eae12f7953faa2de",
+      "scripts/verify_bridge_audit.py": "643a88725573018ef4dab6b6782c21a2c5bac445ebbbfa2edc4407b235531a9e"
+    },
+    "upstream_evidence_enforcement": "pass"
+  },
+  "status": "pass",
+  "step": "2B",
+  "step1_live_replay": {
+    "accepted_target_audit_sha256": "4a22c8964b9be8d5020cf9971213b37c23e30ade4d28575a61beb8549eaab620",
+    "build_jobs": 2520,
+    "build_log_sha256": "756eb79f47551c55e2d476c23dc9937acbadfae470f1cbfafc5102b73b0883b2",
+    "declaration_records": 88,
+    "direct_audit_log_sha256": "701af65d02a43fa4134e4014bcb6b30a9bed352d67deeb47172ad10eebd3d405",
+    "hard_gated_theorems": 54,
+    "original_statement_and_definition_hashes_matched": 87,
+    "status": "pass"
+  },
+  "step1_regressions": {
+    "elapsed_seconds": 0.81,
+    "log_path": "receipts/logs/step2b/step1-regressions.log",
+    "log_sha256": "56baed836f7f1b349966fd9d3276365c30f33c84ef84de98d48aa9bd5ea988fe",
+    "script_path": "scripts/test_audit_gate.py",
+    "script_sha256": "fd7428d8b05a60fd13988435fa3f81b1042715033d473d988d618c76c81a1e04",
+    "status": "pass",
+    "tests": 7
+  },
+  "step2a_regressions": {
+    "elapsed_seconds": 25.899,
+    "log_path": "receipts/logs/step2b/step2a-regressions.log",
+    "log_sha256": "c32e29074614a7c9510f985a0a41c5fcf37ea2772f5a45b65a95040cdc2b3f61",
+    "script_path": "scripts/test_bridge_audit.py",
+    "script_sha256": "e6e33abfe7db9f7480c834532c8fab55cef8d2394d01b8711a79426bd6093002",
+    "status": "pass",
+    "tests": 19
+  },
+  "step2b_clean_isolated_e2e": {
+    "accepted_step2a_records_matched": 15,
+    "local_records": 21,
+    "log_sha256": "5be8a4cfe0bc901b325b2537a50a722fca6200f3024133850a88bd9c933d6a50",
+    "status": "pass",
+    "test": "Step2BAuditTests.test_e2e_clean_workspace_passes",
+    "upstream_package_root": ".lake/packages/evmlean",
+    "upstream_records": 8
+  },
+  "step2b_live_gate": {
+    "accepted_step2a_records_matched": 15,
+    "build_jobs": 2359,
+    "source_audit_sha256": "dd4d96f254537097aa53ac4a3a0a9d6c909c6b7167d57e97eae12f7953faa2de",
+    "status": "pass",
+    "validation_receipt_sha256": "fe208b20d9d3353576089456a88020583315564bc9140b22fcbf2e174c0b6ba4"
+  },
+  "step2b_regressions": {
+    "elapsed_seconds": 64.804,
+    "log_path": "receipts/logs/step2b/regressions.log",
+    "log_sha256": "5be8a4cfe0bc901b325b2537a50a722fca6200f3024133850a88bd9c933d6a50",
+    "script_path": "scripts/test_step2b_audit.py",
+    "script_sha256": "4cd3a7b816b7d56d566504dad3643fe23ff5c8ee2a0fc5c3f9bedbe9384b9bab",
+    "status": "pass",
+    "tests": 27
+  }
+}
