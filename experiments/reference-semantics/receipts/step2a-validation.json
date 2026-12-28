@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "step": "2A",
+  "baseline_commit": "71d0163e6c10daf56d4b246dc4feacf823799236",
+  "toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "manifest_sha256": "b5082b0a5583d562a6034b1744781d0d564d486d04e0905fc349c6fdd7fcf6c6",
+  "lakefile_sha256": "6d47a1cba02162ccb5b43e328d74ea31306a4ca05f44f3ca3b7db4fc24c75f7c",
+  "local_modules": [
+    "Bridge",
+    "Bridge.UInt256BitVec"
+  ],
+  "direct_imports": {
+    "Bridge": [
+      "Bridge.UInt256BitVec",
+      "Init"
+    ],
+    "Bridge.UInt256BitVec": [
+      "Ethereum.UInt256",
+      "Init"
+    ]
+  },
+  "resolved_inputs": {
+    "Bridge": {
+      "source_path": "Bridge.lean",
+      "source_sha256": "d4a7b83db4323495e4b54689745fefe05eafe668cbf738dc7ed6c1b0324e8c26",
+      "olean_path": ".lake/build/lib/lean/Bridge.olean",
+      "olean_sha256": "4b5c0337eec95f860204f9d6a0037a33059986a64d5ec5d15675efab5a8e640d"
+    },
+    "Bridge.UInt256BitVec": {
+      "source_path": "Bridge/UInt256BitVec.lean",
+      "source_sha256": "de2a78117afbc38d3f614c2cf29d3110324358607c3c5851618f2c100e01a53b",
+      "olean_path": ".lake/build/lib/lean/Bridge/UInt256BitVec.olean",
+      "olean_sha256": "484cfa43809a63f9246f6ab8a76be77e9585342a14e58f1cc7bcd5d6657a8c36"
+    }
+  },
+  "declarations": 13,
+  "hard_gated_theorems": 11,
+  "hard_gated_definitions": 2,
+  "compiler_generated_extras": 2,
+  "observational_theorems": 0,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "required_statements_verified": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.counterexample_lnot_ne_neg_zero",
+    "FerrethLeanLab.Bridge.UInt256BitVec.not_forall_toBitVec_lnot_eq_neg",
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_not",
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_toBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_lnot",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_ofBitVec"
+  ],
+  "required_definitions_verified": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec"
+  ],
+  "original_4371_files_count": 866,
+  "original_4371_files_sha256": "74e5472eb11e3ab64267d7f52968419161a5127abc7593762a66354dc8d2829f",
+  "cache_objects": 1110,
+  "disk_budget_bytes": 21474836480,
+  "allocated_bytes": 7076425728,
+  "audit_log_sha256": "f270aefa7830859b2c41cfb23103e1e6a62697b055524b114abf773351b00393",
+  "build_log_sha256": "496714319876b8060881fa7c1f6ec024ffb03bf55f76ec5772976de8457ef2be"
+}

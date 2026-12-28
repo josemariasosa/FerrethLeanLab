@@ -1,0 +1,143 @@
+{
+  "FerrethLeanLab.Bridge.UInt256BitVec.counterexample_lnot_ne_neg_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "fc8e558af438531a214ced210a75838564a493926e2434c2b0eea1950af81f1b"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.not_forall_toBitVec_lnot_eq_neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "efffd9f5c45ce088382f6f64b120b15fcd8abc6618cfb7d9cc893b852467875d"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec": {
+    "axioms": [
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "definition",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "66b3ada28fa6b6c8157760912421d6163ad2d217cefd8178cfecc338c248fa7c",
+    "value_sha256": "0e9c74012fd43475bb1ca4c7c6ee21a739b7425f29ebded4181fa8f977418efd"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec._boxed": {
+    "axioms": [],
+    "hard_gated": true,
+    "in_env": false,
+    "kind": "compiler_extra",
+    "module": "Bridge.UInt256BitVec"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_not": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "d68e1aea1e179da7a00bce779c63c069f7d7277334f8656f0c161b47c6700767"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_toBitVec": {
+    "axioms": [
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "f8697d9a0b568f40fec68167bf5a91437494498c162e57732717925ef65c2fd6"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec": {
+    "axioms": [],
+    "hard_gated": true,
+    "kind": "definition",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "8326ac3e3bd7d3cf4680223494a5f4b60578c749a8c00a876b50cff7a9d5b6fb",
+    "value_sha256": "3b8b4e0f7ce79c52d77016a04281eef18ce9a7d234ff664ee48ec3fad8b2f61e"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec._boxed": {
+    "axioms": [],
+    "hard_gated": true,
+    "in_env": false,
+    "kind": "compiler_extra",
+    "module": "Bridge.UInt256BitVec"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_lnot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "e46b8ea6f427362f71342a8faf240d9a6378c7cb31c19c36e83d8b9b6a1138e8"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_ofBitVec": {
+    "axioms": [
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "748c23f5755cbe2f7f92511266897f1b97be232f4f69c33ffedf422f2831774a"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.toNat_lnot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "613415abdc9f50cc7a221cbcf736a017506412feaf0b0aeeef2e714dc34bbbab"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.toNat_ofBitVec": {
+    "axioms": [
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "9f4b057fd91b2cf815e1e722df4c467d4aa430614adc027da99113fa99957e60"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.toNat_toBitVec": {
+    "axioms": [
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "d384e21e88280e5c6d5c9b9032567828a86a7ff3dfbe48161571d32e58e15ddc"
+  },
+  "FerrethLeanLab.Bridge.UInt256BitVec.uint256_size_eq_pow": {
+    "axioms": [
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "590be308b35e6d25c1fc90a22dab9959f25c479f1666701a93e92594b16891ce"
+  },
+  "_private.Bridge.UInt256BitVec.0.FerrethLeanLab.Bridge.UInt256BitVec.ofNat_toNat": {
+    "axioms": [
+      "propext"
+    ],
+    "hard_gated": true,
+    "kind": "theorem",
+    "module": "Bridge.UInt256BitVec",
+    "type_sha256": "46efe10a0f2ce10ee2aaaea7f4d44a2454c012f02d5fe14aaf2f15bd151e21ee"
+  }
+}

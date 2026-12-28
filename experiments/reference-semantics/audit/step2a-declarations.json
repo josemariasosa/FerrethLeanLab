@@ -1,0 +1,41 @@
+{
+  "modules": [
+    "Bridge",
+    "Bridge.UInt256BitVec"
+  ],
+  "direct_imports": {
+    "Bridge": [
+      "Bridge.UInt256BitVec",
+      "Init"
+    ],
+    "Bridge.UInt256BitVec": [
+      "Ethereum.UInt256",
+      "Init"
+    ]
+  },
+  "local_source_files": {
+    "Bridge": "Bridge.lean",
+    "Bridge.UInt256BitVec": "Bridge/UInt256BitVec.lean"
+  },
+  "theorems": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.counterexample_lnot_ne_neg_zero",
+    "FerrethLeanLab.Bridge.UInt256BitVec.not_forall_toBitVec_lnot_eq_neg",
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_not",
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec_toBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_lnot",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec_ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toNat_lnot",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toNat_ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toNat_toBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.uint256_size_eq_pow",
+    "_private.Bridge.UInt256BitVec.0.FerrethLeanLab.Bridge.UInt256BitVec.ofNat_toNat"
+  ],
+  "definitions": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec"
+  ],
+  "compiler_extras": [
+    "FerrethLeanLab.Bridge.UInt256BitVec.ofBitVec._boxed",
+    "FerrethLeanLab.Bridge.UInt256BitVec.toBitVec._boxed"
+  ]
+}

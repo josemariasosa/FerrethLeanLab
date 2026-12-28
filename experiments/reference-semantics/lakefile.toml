@@ -41,3 +41,7 @@ name = "AuditCommon"
 name = "ReferenceSemantics"
 allowNonModules = true
 
+[[lean_lib]]
+name = "Bridge"
+allowNonModules = true
+
